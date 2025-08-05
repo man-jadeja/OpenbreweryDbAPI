@@ -1,0 +1,6 @@
+@OpenbreweryDbAPI_HostAddress = http://localhost:5083
+
+GET {{OpenbreweryDbAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
